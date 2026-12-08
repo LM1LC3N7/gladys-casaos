@@ -6,8 +6,8 @@
     "en": "Your CasaOS server: CPU, memory, disks, temperatures, apps; start and stop an app.",
     "fr": "Votre serveur CasaOS : CPU, mémoire, disques, températures, applis ; démarrer, arrêter."
   },
-  "version": "0.1.2",
-  "docker_image": "ghcr.io/lm1lc3n7/gladys-casaos:0.1.2",
+  "version": "0.1.3",
+  "docker_image": "ghcr.io/lm1lc3n7/gladys-casaos:0.1.3",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/LM1LC3N7/gladys-casaos/main/cover.png",
   "categories": ["servers"],
