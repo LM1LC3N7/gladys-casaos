@@ -69,6 +69,7 @@ Handoff document: what is done, what was decided, what comes next.
   interval (and never within 30 s of the last read).
 - **CI**: `timeout-minutes` on every workflow (ci 15/20, release and github-release 30, build 60
   for the multi-arch QEMU build).
+- 2026-12-08 — Logo: permitted; no logo clause found; logo https://casaos.zimaspace.com/images/casa_9c491a0f.svg (site header, white wordmark on dark card); holder 'IceWhale Tech' read in the footer (Copyright 2021-2024).
 
 ## Next patch
 

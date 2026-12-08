@@ -29,3 +29,5 @@ password nor a token).
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+
+CasaOS and its logo are trademarks of IceWhale Tech. This integration is unofficial and is not affiliated with, endorsed or sponsored by IceWhale Tech.

@@ -23,3 +23,5 @@ This integration is distributed under the Apache License 2.0 (see `LICENSE`).
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), installed from npm.
+
+CasaOS and its logo are trademarks of IceWhale Tech. This integration is unofficial and is not affiliated with, endorsed or sponsored by IceWhale Tech.

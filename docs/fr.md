@@ -103,3 +103,5 @@ commande n'est jamais envoyée deux fois.
   ne donne rien.
 - Les applications installées hors du magasin de CasaOS (un simple `docker run`) ne sont pas
   listées comme applications par CasaOS, donc pas ici non plus.
+
+CasaOS et son logo sont des marques de IceWhale Tech. Cette intégration est non officielle, sans lien avec IceWhale Tech ni approuvée par IceWhale Tech.

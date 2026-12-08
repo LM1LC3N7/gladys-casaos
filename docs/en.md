@@ -93,3 +93,5 @@ never sent twice.
 - The disk health CasaOS reports is not used: it is `true` whenever SMART gives nothing.
 - Apps installed outside the CasaOS app store (a plain `docker run`) are not listed by CasaOS as
   apps, so not here either.
+
+CasaOS and its logo are trademarks of IceWhale Tech. This integration is unofficial and is not affiliated with, endorsed or sponsored by IceWhale Tech.
